@@ -21,7 +21,7 @@ export default function Navbar() {
     { name: "Work", href: "#work" },
     { name: "Services", href: "#services" },
     { name: "Process", href: "#process" },
-    { name: "Founder", href: "#founder" },
+    { name: "Founders", href: "#founder" },
     { name: "Contact", href: "#contact" },
   ];
 

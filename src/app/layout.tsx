@@ -19,9 +19,12 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   title: "Grevoo Studio | Premium Digital Experiences & Web Design",
-  description: "Grevoo Studio designs and develops luxury, high-performance websites, AI-powered digital products, and cinematic experiences for ambitious brands globally. Founded by Saman Sunasara.",
-  keywords: ["Web Design", "Web Development", "AI Integration", "Grevoo Studio", "Saman Sunasara", "Digital Experience", "Creative Agency"],
-  authors: [{ name: "Saman Sunasara", url: "https://github.com/Saman-Sunasara" }],
+  description: "Grevoo Studio designs and develops luxury, high-performance websites, AI-powered digital products, and cinematic experiences for ambitious brands globally. Founded by Saman Sunasara and Ayreen Shaikh.",
+  keywords: ["Web Design", "Web Development", "AI Integration", "Grevoo Studio", "Saman Sunasara", "Ayreen Shaikh", "Digital Experience", "Creative Agency"],
+  authors: [
+    { name: "Saman Sunasara", url: "https://github.com/Saman-Sunasara" },
+    { name: "Ayreen Shaikh", url: "mailto:ayreenshaykh@gmail.com" },
+  ],
   openGraph: {
     title: "Grevoo Studio | Premium Digital Experiences & Web Design",
     description: "We craft award-winning, premium websites, digital products, and AI-powered experiences for ambitious startups and businesses worldwide.",

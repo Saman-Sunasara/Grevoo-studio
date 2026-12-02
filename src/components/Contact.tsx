@@ -40,7 +40,7 @@ export default function Contact() {
               Ready to create your brand's digital landmark? Fill out the form or reach out directly to set up an introductory consultation.
             </p>
 
-            <div className="space-y-6">
+            <div className="space-y-4">
               <a
                 href="mailto:samanvisuals.39@gmail.com"
                 className="flex items-center gap-4 group p-4 rounded-2xl glass-card border border-white/5 hover:border-brand-purple/20 transition-all duration-300 w-fit"
@@ -49,9 +49,25 @@ export default function Contact() {
                   <Mail size={18} />
                 </div>
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Email Us</p>
-                  <p className="text-sm font-semibold text-white group-hover:text-gradient-purple-cyan transition-colors">
+                  <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Founder & CEO</p>
+                  <p className="text-sm font-semibold text-white">Saman Sunasara</p>
+                  <p className="text-sm font-medium text-zinc-400 group-hover:text-white transition-colors">
                     samanvisuals.39@gmail.com
+                  </p>
+                </div>
+              </a>
+              <a
+                href="mailto:ayreenshaykh@gmail.com"
+                className="flex items-center gap-4 group p-4 rounded-2xl glass-card border border-white/5 hover:border-brand-cyan/20 transition-all duration-300 w-fit"
+              >
+                <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-zinc-400 group-hover:text-white transition-colors">
+                  <Mail size={18} />
+                </div>
+                <div>
+                  <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Co-Founder</p>
+                  <p className="text-sm font-semibold text-white">Ayreen Shaikh</p>
+                  <p className="text-sm font-medium text-zinc-400 group-hover:text-white transition-colors">
+                    ayreenshaykh@gmail.com
                   </p>
                 </div>
               </a>

@@ -38,13 +38,19 @@ export default function Footer() {
           <div className="md:col-span-3">
             <h4 className="text-xs font-bold uppercase tracking-widest text-zinc-400 mb-6">Nav</h4>
             <ul className="space-y-4">
-              {["Work", "Services", "Process", "Founder", "Contact"].map((item) => (
-                <li key={item}>
+              {[
+                { name: "Work", href: "#work" },
+                { name: "Services", href: "#services" },
+                { name: "Process", href: "#process" },
+                { name: "Founders", href: "#founder" },
+                { name: "Contact", href: "#contact" },
+              ].map((item) => (
+                <li key={item.name}>
                   <a
-                    href={`#${item.toLowerCase()}`}
+                    href={item.href}
                     className="text-zinc-500 hover:text-white transition-colors text-sm font-medium"
                   >
-                    {item}
+                    {item.name}
                   </a>
                 </li>
               ))}
@@ -104,14 +110,19 @@ export default function Footer() {
             >
               Grevoo Studio
             </a>
-            . Founder:{" "}
+            . Founders:{" "}
             <a
-              href="https://grevoo.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:samanvisuals.39@gmail.com"
               className="text-zinc-400 hover:text-white hover:underline transition-all"
             >
               Saman Sunasara
+            </a>
+            {" & "}
+            <a
+              href="mailto:ayreenshaykh@gmail.com"
+              className="text-zinc-400 hover:text-white hover:underline transition-all"
+            >
+              Ayreen Shaikh
             </a>
             .
           </p>
